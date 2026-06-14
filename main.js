@@ -1,0 +1,1 @@
+console.log('Kingseal site loaded');
